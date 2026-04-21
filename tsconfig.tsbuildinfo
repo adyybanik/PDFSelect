@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/pdfviewer.tsx","./src/components/selectioncard.tsx","./src/lib/pdfselection.ts","./src/store/pdfstore.ts"],"version":"6.0.3"}
